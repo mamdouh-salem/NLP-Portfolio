@@ -68,3 +68,4 @@ Both sub-systems isolate their requirements using independent Python virtual env
 * Deep Learning Weight Inferences handled directly via native `transformers` tensors.
 * Hardware acceleration hooks configure automated switching between `CUDA` VRAM cores and standard `CPU` system buffers.
 * State telemetry metrics, token inputs, and processing timestamps are saved directly into persistent append-only `.log` local files for continuous system monitoring.
+# NLP-Portfolio
